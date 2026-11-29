@@ -5,9 +5,9 @@
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
    "ok": true,
-   "bytes": 34002,
-   "vless": 124,
-   "sha256": "3e74da4a2681eee5"
+   "bytes": 35635,
+   "vless": 129,
+   "sha256": "4ea757c1248dcee1"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
@@ -25,8 +25,8 @@
    "error": "HTTP Error 403: Forbidden"
   }
  ],
- "unique_configs": 123,
+ "unique_configs": 128,
  "quarantined_xhttp": 0,
- "tcp_endpoints": 47,
- "tcp_alive": 118
+ "tcp_endpoints": 42,
+ "tcp_alive": 127
 }

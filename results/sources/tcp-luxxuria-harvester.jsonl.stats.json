@@ -23,5 +23,5 @@
  "unique_configs": 65,
  "quarantined_xhttp": 10,
  "tcp_endpoints": 62,
- "tcp_alive": 62
+ "tcp_alive": 60
 }

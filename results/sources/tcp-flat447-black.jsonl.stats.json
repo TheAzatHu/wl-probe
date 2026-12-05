@@ -5,13 +5,13 @@
   {
    "url": "https://raw.githubusercontent.com/FLAT447/v2ray-lists/main/BLACK_LTE.txt",
    "ok": true,
-   "bytes": 68955,
-   "vless": 167,
-   "sha256": "a927029495e00e15"
+   "bytes": 34421,
+   "vless": 85,
+   "sha256": "e657adc324805ee0"
   }
  ],
- "unique_configs": 83,
- "quarantined_xhttp": 84,
- "tcp_endpoints": 72,
- "tcp_alive": 58
+ "unique_configs": 52,
+ "quarantined_xhttp": 29,
+ "tcp_endpoints": 49,
+ "tcp_alive": 50
 }

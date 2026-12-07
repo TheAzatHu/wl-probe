@@ -5,25 +5,27 @@
   {
    "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
    "ok": true,
-   "bytes": 377961,
-   "vless": 1204,
-   "sha256": "a99fc4ee32017a08"
+   "bytes": 63429,
+   "vless": 222,
+   "sha256": "db501005d5c487d7"
   },
   {
    "url": "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_VLESS_RUS.txt",
    "ok": true,
-   "bytes": 377961,
-   "vless": 1204,
-   "sha256": "a99fc4ee32017a08"
+   "bytes": 63429,
+   "vless": 222,
+   "sha256": "db501005d5c487d7"
   },
   {
    "url": "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/BLACK_VLESS_RUS.txt",
-   "ok": false,
-   "error": "HTTP Error 504: Gateway Time-out"
+   "ok": true,
+   "bytes": 63429,
+   "vless": 222,
+   "sha256": "db501005d5c487d7"
   }
  ],
- "unique_configs": 978,
- "quarantined_xhttp": 191,
- "tcp_endpoints": 264,
- "tcp_alive": 944
+ "unique_configs": 197,
+ "quarantined_xhttp": 24,
+ "tcp_endpoints": 92,
+ "tcp_alive": 197
 }

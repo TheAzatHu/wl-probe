@@ -5,13 +5,13 @@
   {
    "url": "https://raw.githubusercontent.com/FLAT447/v2ray-lists/main/WHITE_FULL.txt",
    "ok": true,
-   "bytes": 3506,
-   "vless": 11,
-   "sha256": "f2a84f563fafbaba"
+   "bytes": 1185,
+   "vless": 3,
+   "sha256": "a4f2fb9899fd1b5b"
   }
  ],
- "unique_configs": 6,
- "quarantined_xhttp": 5,
- "tcp_endpoints": 6,
- "tcp_alive": 5
+ "unique_configs": 3,
+ "quarantined_xhttp": 0,
+ "tcp_endpoints": 3,
+ "tcp_alive": 3
 }

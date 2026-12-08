@@ -5,20 +5,20 @@
   {
    "url": "https://raw.githubusercontent.com/DarkRoyalty/shnajder-vpn-configs/main/githubmirror/22.txt",
    "ok": true,
-   "bytes": 79137,
-   "vless": 61,
-   "sha256": "059061dc0784e55c"
+   "bytes": 85593,
+   "vless": 88,
+   "sha256": "faa0c07826802f20"
   },
   {
    "url": "https://raw.githubusercontent.com/DarkRoyalty/shnajder-vpn-configs/main/githubmirror/24.txt",
    "ok": true,
-   "bytes": 233495,
-   "vless": 839,
-   "sha256": "e0e09e2b1b4cf3c4"
+   "bytes": 232150,
+   "vless": 836,
+   "sha256": "173ed687611f82f4"
   }
  ],
- "unique_configs": 771,
- "quarantined_xhttp": 104,
- "tcp_endpoints": 723,
- "tcp_alive": 401
+ "unique_configs": 802,
+ "quarantined_xhttp": 99,
+ "tcp_endpoints": 755,
+ "tcp_alive": 424
 }

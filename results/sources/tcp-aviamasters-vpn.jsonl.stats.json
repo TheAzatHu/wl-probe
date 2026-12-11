@@ -5,20 +5,20 @@
   {
    "url": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt",
    "ok": true,
-   "bytes": 11487,
-   "vless": 36,
-   "sha256": "7ae5dd5ac9256f95"
+   "bytes": 8857,
+   "vless": 31,
+   "sha256": "9c2a299d29d17721"
   },
   {
    "url": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt",
    "ok": true,
-   "bytes": 125167,
-   "vless": 310,
-   "sha256": "34233660168ade6c"
+   "bytes": 125828,
+   "vless": 325,
+   "sha256": "5577302edcdc8811"
   }
  ],
- "unique_configs": 262,
- "quarantined_xhttp": 52,
- "tcp_endpoints": 212,
- "tcp_alive": 250
+ "unique_configs": 269,
+ "quarantined_xhttp": 56,
+ "tcp_endpoints": 224,
+ "tcp_alive": 264
 }

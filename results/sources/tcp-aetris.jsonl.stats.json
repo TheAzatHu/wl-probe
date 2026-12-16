@@ -5,13 +5,13 @@
   {
    "url": "https://raw.githubusercontent.com/flaafix/AetrisVPN/main/AetrisVPN.txt",
    "ok": true,
-   "bytes": 124722,
+   "bytes": 126074,
    "vless": 397,
-   "sha256": "d8a08ee21b23523d"
+   "sha256": "b54d6675f3e1d07c"
   }
  ],
- "unique_configs": 308,
+ "unique_configs": 313,
  "quarantined_xhttp": 36,
- "tcp_endpoints": 200,
- "tcp_alive": 81
+ "tcp_endpoints": 193,
+ "tcp_alive": 113
 }

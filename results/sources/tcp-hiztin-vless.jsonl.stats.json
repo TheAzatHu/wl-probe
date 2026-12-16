@@ -5,13 +5,13 @@
   {
    "url": "https://raw.githubusercontent.com/hiztin/VLESS-PO-GRIBI/main/deploy/sub.txt",
    "ok": true,
-   "bytes": 967272,
-   "vless": 2154,
-   "sha256": "98b1b601e44c7033"
+   "bytes": 1015838,
+   "vless": 2263,
+   "sha256": "8a33e963704107a8"
   }
  ],
- "unique_configs": 1554,
- "quarantined_xhttp": 146,
- "tcp_endpoints": 1088,
+ "unique_configs": 1671,
+ "quarantined_xhttp": 155,
+ "tcp_endpoints": 1222,
  "tcp_alive": 824
 }

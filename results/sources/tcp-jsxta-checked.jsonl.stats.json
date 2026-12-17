@@ -4,14 +4,12 @@
  "urls": [
   {
    "url": "https://gbr.mydan.online/configs",
-   "ok": true,
-   "bytes": 40173,
-   "vless": 151,
-   "sha256": "e64c08684adab6f1"
+   "ok": false,
+   "error": "[Errno 104] Connection reset by peer"
   }
  ],
- "unique_configs": 145,
- "quarantined_xhttp": 3,
- "tcp_endpoints": 145,
- "tcp_alive": 58
+ "unique_configs": 0,
+ "quarantined_xhttp": 0,
+ "tcp_endpoints": 0,
+ "tcp_alive": 0
 }

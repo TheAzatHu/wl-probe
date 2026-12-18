@@ -10,9 +10,9 @@
   {
    "url": "https://raw.githubusercontent.com/luxxuria/harvester/main/ping_tested.txt",
    "ok": true,
-   "bytes": 6089,
-   "vless": 20,
-   "sha256": "148aa4e53fd20c95"
+   "bytes": 8058,
+   "vless": 28,
+   "sha256": "9afdadfb3b4b1884"
   },
   {
    "url": "https://cdn.jsdelivr.net/gh/luxxuria/harvester@main/top_600.txt",
@@ -21,7 +21,7 @@
   }
  ],
  "unique_configs": 15,
- "quarantined_xhttp": 5,
+ "quarantined_xhttp": 13,
  "tcp_endpoints": 15,
  "tcp_alive": 15
 }

@@ -5,9 +5,9 @@
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
    "ok": true,
-   "bytes": 22608,
-   "vless": 66,
-   "sha256": "67d92348dcf9e0c4"
+   "bytes": 30152,
+   "vless": 83,
+   "sha256": "c6cd4008e4d7f4be"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
@@ -25,8 +25,8 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "unique_configs": 61,
- "quarantined_xhttp": 5,
- "tcp_endpoints": 22,
- "tcp_alive": 58
+ "unique_configs": 72,
+ "quarantined_xhttp": 8,
+ "tcp_endpoints": 25,
+ "tcp_alive": 72
 }

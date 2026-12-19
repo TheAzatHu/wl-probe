@@ -12,13 +12,13 @@
   {
    "url": "https://raw.githubusercontent.com/DarkRoyalty/shnajder-vpn-configs/main/githubmirror/24.txt",
    "ok": true,
-   "bytes": 218704,
-   "vless": 784,
-   "sha256": "36b1c27ff6a520f9"
+   "bytes": 226623,
+   "vless": 807,
+   "sha256": "aa90ab0d440fda1a"
   }
  ],
- "unique_configs": 825,
- "quarantined_xhttp": 98,
- "tcp_endpoints": 722,
- "tcp_alive": 474
+ "unique_configs": 840,
+ "quarantined_xhttp": 110,
+ "tcp_endpoints": 735,
+ "tcp_alive": 492
 }

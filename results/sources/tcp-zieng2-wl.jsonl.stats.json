@@ -5,9 +5,9 @@
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
    "ok": true,
-   "bytes": 28046,
+   "bytes": 30161,
    "vless": 76,
-   "sha256": "66394f42cef345fa"
+   "sha256": "688bfb8db8f65a12"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
@@ -26,7 +26,7 @@
   }
  ],
  "unique_configs": 65,
- "quarantined_xhttp": 11,
- "tcp_endpoints": 24,
- "tcp_alive": 63
+ "quarantined_xhttp": 10,
+ "tcp_endpoints": 23,
+ "tcp_alive": 65
 }

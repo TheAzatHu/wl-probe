@@ -5,34 +5,34 @@
   {
    "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
    "ok": true,
-   "bytes": 28211,
-   "vless": 92,
-   "sha256": "1f78bd24f8a1c196"
+   "bytes": 15770,
+   "vless": 45,
+   "sha256": "bfdf078b32eddd47"
   },
   {
    "url": "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-all.txt",
    "ok": true,
-   "bytes": 28211,
-   "vless": 92,
-   "sha256": "1f78bd24f8a1c196"
+   "bytes": 15770,
+   "vless": 45,
+   "sha256": "bfdf078b32eddd47"
   },
   {
    "url": "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/WHITE-CIDR-RU-all.txt",
    "ok": true,
-   "bytes": 28211,
-   "vless": 92,
-   "sha256": "1f78bd24f8a1c196"
+   "bytes": 15770,
+   "vless": 45,
+   "sha256": "bfdf078b32eddd47"
   },
   {
    "url": "https://bitbucket.org/igareck/vpn-configs-for-russia/raw/main/WHITE-CIDR-RU-all.txt",
    "ok": true,
-   "bytes": 28211,
-   "vless": 92,
-   "sha256": "1f78bd24f8a1c196"
+   "bytes": 15770,
+   "vless": 45,
+   "sha256": "bfdf078b32eddd47"
   }
  ],
- "unique_configs": 59,
- "quarantined_xhttp": 30,
- "tcp_endpoints": 20,
- "tcp_alive": 52
+ "unique_configs": 27,
+ "quarantined_xhttp": 15,
+ "tcp_endpoints": 4,
+ "tcp_alive": 20
 }

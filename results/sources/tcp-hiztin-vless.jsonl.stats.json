@@ -4,14 +4,12 @@
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/hiztin/VLESS-PO-GRIBI/main/deploy/sub.txt",
-   "ok": true,
-   "bytes": 905613,
-   "vless": 1829,
-   "sha256": "eb4d57fe005e2b50"
+   "ok": false,
+   "error": "HTTP Error 503: Backend.max_conn reached"
   }
  ],
- "unique_configs": 1384,
- "quarantined_xhttp": 91,
- "tcp_endpoints": 1112,
- "tcp_alive": 681
+ "unique_configs": 0,
+ "quarantined_xhttp": 0,
+ "tcp_endpoints": 0,
+ "tcp_alive": 0
 }

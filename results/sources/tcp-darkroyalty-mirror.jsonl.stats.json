@@ -4,17 +4,21 @@
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/DarkRoyalty/shnajder-vpn-configs/main/githubmirror/22.txt",
-   "ok": false,
-   "error": "HTTP Error 503: Backend.max_conn reached"
+   "ok": true,
+   "bytes": 99982,
+   "vless": 70,
+   "sha256": "da34fce3aed5e3b8"
   },
   {
    "url": "https://raw.githubusercontent.com/DarkRoyalty/shnajder-vpn-configs/main/githubmirror/24.txt",
-   "ok": false,
-   "error": "HTTP Error 503: Backend.max_conn reached"
+   "ok": true,
+   "bytes": 220410,
+   "vless": 789,
+   "sha256": "287be99c53e2db17"
   }
  ],
- "unique_configs": 0,
- "quarantined_xhttp": 0,
- "tcp_endpoints": 0,
- "tcp_alive": 0
+ "unique_configs": 762,
+ "quarantined_xhttp": 85,
+ "tcp_endpoints": 723,
+ "tcp_alive": 411
 }

@@ -10,9 +10,9 @@
   {
    "url": "https://raw.githubusercontent.com/luxxuria/harvester/main/ping_tested.txt",
    "ok": true,
-   "bytes": 15188,
-   "vless": 52,
-   "sha256": "d128f241759c7442"
+   "bytes": 31068,
+   "vless": 106,
+   "sha256": "d1192d47bc13dbf3"
   },
   {
    "url": "https://cdn.jsdelivr.net/gh/luxxuria/harvester@main/top_600.txt",
@@ -20,8 +20,8 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "unique_configs": 41,
- "quarantined_xhttp": 11,
- "tcp_endpoints": 41,
- "tcp_alive": 41
+ "unique_configs": 90,
+ "quarantined_xhttp": 16,
+ "tcp_endpoints": 87,
+ "tcp_alive": 89
 }

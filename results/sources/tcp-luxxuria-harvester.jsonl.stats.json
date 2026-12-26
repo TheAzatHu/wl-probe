@@ -5,12 +5,14 @@
   {
    "url": "https://raw.githubusercontent.com/luxxuria/harvester/main/top_600.txt",
    "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   {
    "url": "https://raw.githubusercontent.com/luxxuria/harvester/main/ping_tested.txt",
-   "ok": false,
-   "error": "HTTP Error 503: Backend.max_conn reached"
+   "ok": true,
+   "bytes": 11108,
+   "vless": 36,
+   "sha256": "8dfc7ac234c29d27"
   },
   {
    "url": "https://cdn.jsdelivr.net/gh/luxxuria/harvester@main/top_600.txt",
@@ -18,8 +20,8 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "unique_configs": 0,
- "quarantined_xhttp": 0,
- "tcp_endpoints": 0,
- "tcp_alive": 0
+ "unique_configs": 26,
+ "quarantined_xhttp": 10,
+ "tcp_endpoints": 26,
+ "tcp_alive": 25
 }

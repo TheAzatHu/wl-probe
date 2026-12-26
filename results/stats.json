@@ -1,57 +1,30 @@
 {
- "generated_at": "2026-12-26T16:33:22+00:00",
- "http_alive_total": 1611,
- "published": 251,
- "published_ru": 10,
+ "generated_at": "2026-12-26T21:02:25+00:00",
+ "http_alive_total": 1586,
+ "published": 1283,
+ "published_ru": 0,
  "by_country": {
-  "US": 95,
-  "DE": 36,
-  "NL": 27,
-  "JP": 12,
-  "SG": 10,
-  "RU": 10,
-  "AE": 7,
-  "FI": 6,
-  "KR": 6,
-  "PL": 4,
-  "IT": 4,
-  "SC": 4,
-  "IN": 4,
-  "TR": 4,
-  "FR": 3,
-  "IL": 2,
-  "CA": 2,
-  "TM": 2,
-  "AL": 2,
-  "GR": 2
+  "ZZ": 1283
  },
  "by_source": {
-  "rjsxrd-bypass": 1120,
-  "igareck-black-vless": 264,
-  "hiztin-vless": 201,
-  "darkroyalty-mirror": 152,
-  "aviamasters-vpn": 125,
+  "rjsxrd-bypass": 1068,
+  "igareck-black-vless": 263,
+  "hiztin-vless": 220,
+  "darkroyalty-mirror": 155,
+  "aviamasters-vpn": 120,
   "aetris": 48,
-  "val41k-bypass": 24,
-  "zieng2-wl": 9,
+  "val41k-bypass": 25,
+  "luxxuria-harvester": 23,
+  "zieng2-wl": 16,
   "val41k-black": 4,
   "flat447-black": 3
  },
  "by_category": {
-  "general": 188,
-  "whitelist": 39,
-  "discovery": 24
+  "general": 1122,
+  "whitelist": 108,
+  "discovery": 53
  },
  "top_asn": {
-  "16509 Amazon.com, Inc.": 4,
-  "30088 GTHost": 4,
-  "16276 OVH SAS": 4,
-  "63023 GTHost": 4,
-  "212238 Datacamp Limited": 4,
-  "35916 MULTACOM CORPORATION": 4,
-  "36352 HostPapa": 4,
-  "45102 Alibaba (US) Technology Co., Ltd.": 4,
-  "204957 Route 95 LLC": 4,
-  "13335 Cloudflare, Inc.": 4
+  "None None": 1283
  }
 }

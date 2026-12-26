@@ -1,30 +1,58 @@
 {
- "generated_at": "2026-12-25T23:04:16+00:00",
- "http_alive_total": 1748,
- "published": 1400,
- "published_ru": 0,
+ "generated_at": "2026-12-26T03:09:38+00:00",
+ "http_alive_total": 4450,
+ "published": 339,
+ "published_ru": 21,
  "by_country": {
-  "ZZ": 1400
+  "US": 106,
+  "DE": 36,
+  "NL": 34,
+  "RU": 21,
+  "SG": 15,
+  "JP": 13,
+  "FR": 9,
+  "AE": 8,
+  "CA": 7,
+  "PL": 7,
+  "FI": 5,
+  "LV": 5,
+  "IN": 5,
+  "IL": 4,
+  "CZ": 4,
+  "CH": 4,
+  "IT": 4,
+  "SC": 4,
+  "DK": 4,
+  "HK": 4
  },
  "by_source": {
-  "rjsxrd-bypass": 1353,
-  "igareck-black-vless": 275,
-  "darkroyalty-mirror": 165,
-  "aviamasters-vpn": 139,
-  "aetris": 46,
-  "val41k-bypass": 23,
+  "igareck-black-vless": 2818,
+  "rjsxrd-bypass": 1775,
+  "darkroyalty-mirror": 163,
+  "aviamasters-vpn": 113,
+  "val41k-bypass": 51,
+  "aetris": 47,
   "zieng2-wl": 23,
-  "luxxuria-harvester": 17,
-  "igareck-white-all": 8,
+  "igareck-white-all": 9,
+  "igareck-white-checked": 5,
   "val41k-black": 4,
   "flat447-black": 3
  },
  "by_category": {
-  "whitelist": 119,
-  "discovery": 110,
-  "general": 1171
+  "general": 255,
+  "discovery": 63,
+  "whitelist": 21
  },
  "top_asn": {
-  "None None": 1400
+  "63023 GTHost": 4,
+  "14618 Amazon.com, Inc.": 4,
+  "16276 OVH SAS": 4,
+  "16509 Amazon.com, Inc.": 4,
+  "13335 Cloudflare, Inc.": 4,
+  "212238 Datacamp Limited": 4,
+  "41745 Ilia Baikov": 4,
+  "209242 Cloudflare London, LLC": 4,
+  "31898 Oracle Corporation": 4,
+  "30088 GTHost": 4
  }
 }

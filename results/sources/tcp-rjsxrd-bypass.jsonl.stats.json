@@ -5,13 +5,13 @@
   {
    "url": "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/githubmirror/bypass/bypass-all.txt",
    "ok": true,
-   "bytes": 746998,
-   "vless": 1432,
-   "sha256": "997cdc929b82ceac"
+   "bytes": 701541,
+   "vless": 1337,
+   "sha256": "2086f9040a53f37b"
   }
  ],
- "unique_configs": 1272,
- "quarantined_xhttp": 67,
- "tcp_endpoints": 892,
- "tcp_alive": 1270
+ "unique_configs": 1182,
+ "quarantined_xhttp": 73,
+ "tcp_endpoints": 834,
+ "tcp_alive": 1180
 }

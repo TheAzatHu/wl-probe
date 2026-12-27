@@ -4,10 +4,8 @@
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
-   "ok": true,
-   "bytes": 4604,
-   "vless": 17,
-   "sha256": "a0784de32f9651fa"
+   "ok": false,
+   "error": "HTTP Error 503: Backend.max_conn reached"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
@@ -25,8 +23,8 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "unique_configs": 17,
+ "unique_configs": 0,
  "quarantined_xhttp": 0,
- "tcp_endpoints": 6,
- "tcp_alive": 17
+ "tcp_endpoints": 0,
+ "tcp_alive": 0
 }

@@ -5,14 +5,14 @@
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
    "ok": true,
-   "bytes": 5240,
-   "vless": 19,
-   "sha256": "0e2589817ba01f79"
+   "bytes": 6127,
+   "vless": 22,
+   "sha256": "7e6d5d239757f749"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
    "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "error": "HTTP Error 504: Gateway Time-out"
   },
   {
    "url": "https://gitlab.com/zieng2/wl/raw/main/vless_universal.txt",
@@ -25,8 +25,8 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "unique_configs": 18,
- "quarantined_xhttp": 0,
- "tcp_endpoints": 7,
- "tcp_alive": 18
+ "unique_configs": 19,
+ "quarantined_xhttp": 1,
+ "tcp_endpoints": 8,
+ "tcp_alive": 19
 }

@@ -4,17 +4,21 @@
  "urls": [
   {
    "url": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt",
-   "ok": false,
-   "error": "HTTP Error 503: Backend.max_conn reached"
+   "ok": true,
+   "bytes": 40887,
+   "vless": 91,
+   "sha256": "3b524b7083cf2de5"
   },
   {
    "url": "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt",
-   "ok": false,
-   "error": "HTTP Error 503: Backend.max_conn reached"
+   "ok": true,
+   "bytes": 120606,
+   "vless": 261,
+   "sha256": "8544e4511244f954"
   }
  ],
- "unique_configs": 0,
- "quarantined_xhttp": 0,
- "tcp_endpoints": 0,
- "tcp_alive": 0
+ "unique_configs": 246,
+ "quarantined_xhttp": 75,
+ "tcp_endpoints": 197,
+ "tcp_alive": 240
 }

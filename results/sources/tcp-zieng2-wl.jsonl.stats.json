@@ -5,9 +5,9 @@
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
    "ok": true,
-   "bytes": 6978,
-   "vless": 25,
-   "sha256": "ce8eacecc5fea01e"
+   "bytes": 5282,
+   "vless": 20,
+   "sha256": "de5a6f95aa16864d"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
@@ -22,11 +22,11 @@
   {
    "url": "https://hub.mos.ru/zieng2/wl/raw/main/list_universal.txt",
    "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   }
  ],
- "unique_configs": 25,
+ "unique_configs": 20,
  "quarantined_xhttp": 0,
- "tcp_endpoints": 9,
- "tcp_alive": 21
+ "tcp_endpoints": 8,
+ "tcp_alive": 20
 }

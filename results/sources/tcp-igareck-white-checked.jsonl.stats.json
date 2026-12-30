@@ -5,30 +5,28 @@
   {
    "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
    "ok": true,
-   "bytes": 1828,
+   "bytes": 1930,
    "vless": 5,
-   "sha256": "a73556771118dcf5"
+   "sha256": "938ed63138f56cf1"
   },
   {
    "url": "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-checked.txt",
    "ok": true,
-   "bytes": 1828,
+   "bytes": 1930,
    "vless": 5,
-   "sha256": "a73556771118dcf5"
+   "sha256": "938ed63138f56cf1"
   },
   {
    "url": "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/WHITE-CIDR-RU-checked.txt",
-   "ok": true,
-   "bytes": 1828,
-   "vless": 5,
-   "sha256": "a73556771118dcf5"
+   "ok": false,
+   "error": "HTTP Error 504: Gateway Time-out"
   },
   {
    "url": "https://bitbucket.org/igareck/vpn-configs-for-russia/raw/main/WHITE-CIDR-RU-checked.txt",
    "ok": true,
-   "bytes": 1828,
+   "bytes": 1930,
    "vless": 5,
-   "sha256": "a73556771118dcf5"
+   "sha256": "938ed63138f56cf1"
   }
  ],
  "unique_configs": 5,

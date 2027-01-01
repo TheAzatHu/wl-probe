@@ -5,13 +5,13 @@
   {
    "url": "https://gbr.mydan.online/configs",
    "ok": true,
-   "bytes": 48871,
+   "bytes": 48847,
    "vless": 186,
-   "sha256": "d2dbe1b468f0bbee"
+   "sha256": "b706a9650e81f5c4"
   }
  ],
  "unique_configs": 180,
  "quarantined_xhttp": 3,
  "tcp_endpoints": 180,
- "tcp_alive": 54
+ "tcp_alive": 53
 }

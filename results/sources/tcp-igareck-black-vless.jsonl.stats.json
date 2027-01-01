@@ -5,27 +5,27 @@
   {
    "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
    "ok": true,
-   "bytes": 81090,
-   "vless": 301,
-   "sha256": "cf80413594fbc059"
+   "bytes": 212731,
+   "vless": 735,
+   "sha256": "45ea02403c122b4c"
   },
   {
    "url": "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_VLESS_RUS.txt",
    "ok": true,
-   "bytes": 81090,
-   "vless": 301,
-   "sha256": "cf80413594fbc059"
+   "bytes": 212731,
+   "vless": 735,
+   "sha256": "45ea02403c122b4c"
   },
   {
    "url": "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/BLACK_VLESS_RUS.txt",
    "ok": true,
-   "bytes": 81090,
-   "vless": 301,
-   "sha256": "cf80413594fbc059"
+   "bytes": 212731,
+   "vless": 735,
+   "sha256": "45ea02403c122b4c"
   }
  ],
- "unique_configs": 252,
- "quarantined_xhttp": 49,
- "tcp_endpoints": 100,
- "tcp_alive": 248
+ "unique_configs": 632,
+ "quarantined_xhttp": 101,
+ "tcp_endpoints": 142,
+ "tcp_alive": 625
 }

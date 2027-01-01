@@ -5,9 +5,9 @@
   {
    "url": "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
    "ok": true,
-   "bytes": 3809,
+   "bytes": 3722,
    "vless": 14,
-   "sha256": "be38c84252d0949a"
+   "sha256": "79a99d375bca1a66"
   },
   {
    "url": "https://codeberg.org/zieng2/wl/raw/branch/main/vless_universal.txt",
